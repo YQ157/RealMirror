@@ -1,0 +1,37 @@
+# Local machine configuration
+/local.properties
+/.idea/
+/.vscode/
+*.iml
+
+# Gradle and Kotlin build state
+/.gradle/
+/.kotlin/
+/build/
+**/build/
+
+# Native build outputs and profiling captures
+/.cxx/
+/.externalNativeBuild/
+/captures/
+
+# Packaged artifacts and logs
+*.apk
+*.aab
+*.ap_
+*.log
+*.hprof
+hs_err_pid*
+replay_pid*
+
+# Signing files and local secrets
+*.jks
+*.keystore
+/keystore.properties
+/secrets.properties
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+*.jks

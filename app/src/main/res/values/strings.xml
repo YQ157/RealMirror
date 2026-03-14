@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">RealMirror</string>
+    <string name="status_non_mirrored">Non-mirrored</string>
+    <string name="status_mirrored">Mirrored</string>
+    <string name="action_switch_to_mirror">Switch to mirrored</string>
+    <string name="action_switch_to_non_mirror">Switch to non-mirrored</string>
+    <string name="permission_denied_message">请授予相机权限后重新打开应用。</string>
+    <string name="camera_start_failed">前置摄像头启动失败</string>
+</resources>
